@@ -33,6 +33,8 @@ Visit the [Datsets page](https://resstock.nlr.gov/datasets) for access to the pu
 
 Read the [technical reference documentation]({{  site.baseurl  }}{% link assets/trd/ResStockTechnicalReferenceGuide_2025_1.pdf %}) for the most recent baseline model inputs and assumptions.
 
+{% include corpus_chapters.html pdf="ResStockTechnicalReferenceGuide_2025_1.pdf" %}
+
 Learn who is using the data and how with the in-depth [user summary snapshot]({{  site.baseurl  }}{% link assets/pdfs/NREL-Bldgs-BuildStock_infographic-FY25.pdf %}). A shorter version of this information is seen below.
 
 ![](/assets/images/BuildStock_Engagement_Highlight_Slide_1.svg)
