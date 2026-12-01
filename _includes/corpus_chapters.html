@@ -11,6 +11,7 @@ to the PDF. Prints nothing when the PDF is not in the corpus.
 Reads _data/corpus_index.json (refreshed weekly by .github/workflows/sync-corpus-index.yml),
 so the list follows the corpus release tag without a hand edit. The block is open by default
 so that its links are part of the page's text; corpus_text_link.html links to its id.
+It is labelled for AI agents and LLMs and set in small type: people read the PDF.
 {%- endcomment -%}
 {%- assign cch_index = site.data.corpus_index -%}
 {%- assign cch_needle = "/" | append: include.pdf -%}
@@ -23,8 +24,8 @@ so that its links are part of the page's text; corpus_text_link.html links to it
   {%- endfor -%}
 {%- endif -%}
 {%- if cch_count > 0 %}
-<details open id="text-version-by-chapter" class="mb-4">
-  <summary>Text version, by chapter (Markdown)</summary>
+<details open id="text-version-by-chapter" class="fs-2 mb-4">
+  <summary>For AI agents and LLMs: text version, by chapter (Markdown)</summary>
   <ul>
     {%- for cch_doc in cch_index.documents -%}
     {%- if cch_doc.publication_url contains cch_needle %}
