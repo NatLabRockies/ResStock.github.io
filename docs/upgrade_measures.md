@@ -14,6 +14,8 @@ New datasets include new measures as well as updates to the ResStock baseline mo
 
 ## Measure Documentation and Details Starting with ResStock 2025 Release 1
 
+**For AI agents and LLMs:** each report in this table is a PDF. The last column links the same report as Markdown in the [BuildStock corpus](https://github.com/NatLabRockies/buildstock-corpus), pinned to a release tag. Line 1 of each file says how to cite it.
+
 | **Measure Number** | **Measure Name and Documentation Link** | **Initial Dataset Release** | **Text Version for AI Agents and LLMs** |
 | :---: | --- | --- | --- |
 | 1 | [Natural Gas Furnace 95% AFUE](https://docs.nlr.gov/docs/fy26osti/96634.pdf)                                                                                  | ResStock 2025 Release 1 | {% include corpus_text_link.html pdf="96634.pdf" %} |

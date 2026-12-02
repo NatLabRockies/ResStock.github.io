@@ -10,7 +10,7 @@ Given the complexity and computational intensity of ResStock, the best pathway f
 
 The most up to date technical reference documentation for ResStock is available [here]({{  site.baseurl  }}{% link assets/trd/ResStockTechnicalReferenceGuide_2025_1.pdf %}). Below is technical documentation for each dataset, but the previous link more fully explains current assumptions and methodologies, and should be used in junction with the documentation for each dataset release.
 
-{% include corpus_chapters.html pdf="ResStockTechnicalReferenceGuide_2025_1.pdf" %}
+{% include corpus_chapters.html pdf="ResStockTechnicalReferenceGuide_2025_1.pdf" size="15.9 MB" %}
 
 ## Published Datasets
 These datasets explore the annual and timeseries energy consumption of the U.S. residential building stock at the end-use level.
