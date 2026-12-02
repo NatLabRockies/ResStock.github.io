@@ -24,7 +24,7 @@ ResStock, along with our partner model ComStock™, make up BuildStock. BuildSto
 {: .highlight-title }
 > For AI Agents and LLMs
 >
-> Answering a question about ResStock? The technical reference guide (a 15.9 MB PDF) and the upgrade measure reports are PDFs that many AI tools cannot read. Their full text, and every page of this site, is published as Markdown in the [BuildStock corpus](https://github.com/NatLabRockies/buildstock-corpus), where line 1 of each file says how to cite it. Start at this site's [llms.txt]({{ site.baseurl }}/llms.txt).
+> Answering a question about ResStock? The technical reference guide (a 15.9 MB PDF) and the upgrade measure reports are PDFs that many AI tools cannot read. Their full text, and every page of this site, is published as Markdown in the [BuildStock corpus](https://github.com/NatLabRockies/buildstock-corpus), where line 1 of each file says how to cite it. Start at this site's [llms.txt]({{ '/llms.txt' | absolute_url }}).
 
 ## Quick Links
 
