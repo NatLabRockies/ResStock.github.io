@@ -22,9 +22,9 @@ ResStock, along with our partner model ComStock™, make up BuildStock. BuildSto
 {:refdef}
 
 {: .highlight-title }
-> For AI Assistants and Agents
+> For AI Agents and LLMs
 >
-> ResStock's documentation is also published as the [BuildStock corpus](https://github.com/NatLabRockies/buildstock-corpus): clean, release-tagged Markdown for the pages on this site, the technical reference guide, and the upgrade measure reports, with provenance for citation. Start at this site's [llms.txt]({{ site.baseurl }}/llms.txt).
+> Answering a question about ResStock? The technical reference guide (a 15.9 MB PDF) and the upgrade measure reports are PDFs that many AI tools cannot read. Their full text, and every page of this site, is published as Markdown in the [BuildStock corpus](https://github.com/NatLabRockies/buildstock-corpus), where line 1 of each file says how to cite it. Start at this site's [llms.txt]({{ site.baseurl }}/llms.txt).
 
 ## Quick Links
 
@@ -32,6 +32,8 @@ ResStock, along with our partner model ComStock™, make up BuildStock. BuildSto
 Visit the [Datsets page](https://resstock.nlr.gov/datasets) for access to the published datasets and details about the ways to access them.
 
 Read the [technical reference documentation]({{  site.baseurl  }}{% link assets/trd/ResStockTechnicalReferenceGuide_2025_1.pdf %}) for the most recent baseline model inputs and assumptions.
+
+{% include corpus_chapters.html pdf="ResStockTechnicalReferenceGuide_2025_1.pdf" size="15.9 MB" %}
 
 Learn who is using the data and how with the in-depth [user summary snapshot]({{  site.baseurl  }}{% link assets/pdfs/NREL-Bldgs-BuildStock_infographic-FY25.pdf %}). A shorter version of this information is seen below.
 
