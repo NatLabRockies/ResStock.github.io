@@ -1,5 +1,5 @@
 title: ResStock
-description: ResStock Documentation
+description: "ResStock is a U.S. Department of Energy model and dataset of the residential building stock, developed by the National Laboratory of the Rockies (NLR)."
 # theme: just-the-docs
 remote_theme: pmarsceill/just-the-docs
 # Host only. GitHub Pages adds baseurl (/ResStock.github.io) for this project site,
